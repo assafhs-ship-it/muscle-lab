@@ -216,36 +216,6 @@ window.EXERCISES = [
     "muscleMap": "assets/exercises/bicycle-ab-crunches/muscles.webp?v=3"
   },
   {
-    "id": "mountain-climbers",
-    "name": "Mountain Climbers",
-    "group": "Core",
-    "category": "Core Muscles",
-    "equipment": "Bodyweight",
-    "level": "Beginner",
-    "description": "From a high plank, you drive your knees toward your chest one at a time, as if running in place on your hands. It works the core hard to keep your hips steady, and the quick pace also raises your heart rate.",
-    "steps": [
-      "Start in a high plank: hands under your shoulders, arms straight, body in a straight line from head to heels.",
-      "Brace your core and keep your hips level with your shoulders.",
-      "Drive your right knee toward your chest, keeping the foot off the floor.",
-      "Return it to the plank and at the same moment drive your left knee forward.",
-      "Keep switching legs in a steady running rhythm; start slowly and speed up once your form is solid."
-    ],
-    "muscles": [
-      { "name": "Abdominals", "role": "Primary" },
-      { "name": "Hip flexors", "role": "Primary" },
-      { "name": "Obliques", "role": "Secondary" },
-      { "name": "Shoulders", "role": "Secondary" },
-      { "name": "Quadriceps", "role": "Secondary" }
-    ],
-    "tips": [
-      "Keep your shoulders over your hands; don't let them drift back.",
-      "Don't let your hips bounce up and down or stick up in the air.",
-      "Try 3 rounds of 20–30 seconds, resting 30 seconds between them."
-    ],
-    "animation": { "type": "image", "src": "assets/exercises/mountain-climbers/1.webp?v=3" },
-    "muscleMap": "assets/exercises/mountain-climbers/muscles.webp?v=3"
-  },
-  {
     "id": "lying-leg-raises",
     "name": "Lying Leg Raises",
     "group": "Core",

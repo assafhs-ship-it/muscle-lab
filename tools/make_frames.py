@@ -33,7 +33,6 @@ EXERCISES = {
                                          'Images/Back muscle lying/BML2.png'],
     'elbow-plank': ['Images/Elbow Plank/EP1.png'],          # single still (shown with "type": "image")
     'bicycle-ab-crunches': ['Images/Bicycle Ab Crunches/BAC1.png'],   # single still
-    'mountain-climbers': ['Images/Mountain Climbers/MC1.png'],        # single still
     'bench-crunch': ['Images/crunch while the legs are on the bench/cwlob1.png'],   # single still
     'bench-triceps-dips': ['Images/Bench Triceps Dips/BTD1.png'],    # single still, white background
     'bird-dog': ['Images/Bird Dog/BD1.png'],                          # single still
